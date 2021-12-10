@@ -4,7 +4,7 @@ In this tutorial we'll show you how to use basic functionality of Stratis Unreal
 
 ## Prerequisite
 
-You need to setup your project and Stratis Unreal Plugin within it. If you looking for a tutorial about basic project setup, please check our [tutorial #0](https://github.com/stratisproject/UnrealEnginePlugin).
+You need to setup your project and Stratis Unreal Plugin within it. If you looking for a tutorial about basic project setup, please check our [tutorial #0](https://github.com/stratisproject/UnrealEnginePlugin/wiki/Tutorial-%230.-Setting-up-a-basic-project.).
 
 ## Setting up `StratisUnrealManager` and creating a wallet
 
